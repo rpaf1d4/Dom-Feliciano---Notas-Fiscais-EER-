@@ -1,0 +1,396 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Padrão" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_transactionItem" Type="InArgument(sd:DataRow)" />
+    <x:Property Name="in_PC" Type="InArgument(x:String)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap:VirtualizedContainerService.HintSize>1212,3503</sap:VirtualizedContainerService.HintSize>
+  <sap2010:WorkflowViewState.IdRef>Padrão_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Triggers</x:String>
+      <x:String>UiPath.Platform.Triggers</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Triggers</x:String>
+      <x:String>UiPath.Platform.Triggers.Scope</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Padrão" sap:VirtualizedContainerService.HintSize="546,3438" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="StartDate" />
+      <Variable x:TypeArguments="x:String" Name="EndDate" />
+      <Variable x:TypeArguments="x:String" Name="Etapa" />
+      <Variable x:TypeArguments="x:String" Name="SubLote" />
+      <Variable x:TypeArguments="x:String" Name="Equipamento" />
+      <Variable x:TypeArguments="x:String" Name="Ficha" />
+      <Variable x:TypeArguments="x:String" Name="Encarregado" />
+      <Variable x:TypeArguments="x:String" Name="Quantidade" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="484,141" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="[UiPath.Core.Activities.LogLevel.Info]" Message="[&quot;Inicio - Padrão&quot;]">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:LogMessage>
+    <ui:MultipleAssign DisplayName="Colunas" sap:VirtualizedContainerService.HintSize="484,52" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+      <ui:MultipleAssign.AssignOperations>
+        <scg:List x:TypeArguments="ui:AssignOperation" Capacity="16">
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[StartDate]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[in_TransactionItem.Item("StartDate").ToString]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[EndDate]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[in_TransactionItem.Item("EndDate").ToString]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[Etapa]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[in_TransactionItem.Item("Etapa").ToString]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_4">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[SubLote]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[in_TransactionItem.Item("SubLote").ToString]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_5">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[Equipamento]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[in_TransactionItem.Item("Equipamento").ToString]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_6">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[Ficha]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[in_TransactionItem.Item("Ficha").ToString]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_7">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[Encarregado]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[in_TransactionItem.Item("Encarregado").ToString]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_8">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:String">[Quantidade]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:String">[in_TransactionItem.Item("Quantidade").ToString]</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+        </scg:List>
+      </ui:MultipleAssign.AssignOperations>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </ui:MultipleAssign>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Application: Lançamentos de Produção/Transformação" sap:VirtualizedContainerService.HintSize="484,52" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" OpenMode="Never" ScopeGuid="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="450,272" sap2010:WorkflowViewState.IdRef="Sequence_24">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Cria [Ins]'" sap:VirtualizedContainerService.HintSize="388,157" sap2010:WorkflowViewState.IdRef="NClick_1" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Version="V3">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CvElementArea="321, 58, 157, 26" CvTextArea="389, 65, 43, 14" CvTextArgument="Cria [Ins]" CvType="Button" DesignTimeRectangle="321, 58, 156, 26" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Cria [Ins]'" Guid="c2214c20-9995-4389-8057-9975f5748e83" ImageBase64="" InformativeScreenshot="7f9b36a09f1168f484f9f9e005babad5.png" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfBpro' title='Lançamentos de Produção/Transformação' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V2" Visibility="Visible" />
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="188, 176, 486, 236" FilePath="[in_PC]" IconBase64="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" InformativeScreenshot="4a7d5f70e3c4ae2f7a7aa4fe21339458.png" Selector="&lt;wnd app='sga.exe' cls='TfBpro' title='Lançamentos de Produção/Transformação' /&gt;" Title="Novo Lançamento de Produção" />
+      </uix:NApplicationCard.TargetApp>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uix:NApplicationCard>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="Never" DisplayName="Use Application: Novo Lançamento de Produção" sap:VirtualizedContainerService.HintSize="484,2962" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" OpenMode="Never" ScopeGuid="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="450,2671" sap2010:WorkflowViewState.IdRef="Sequence_23">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="0.4" DelayBefore="0.4" DisplayName="Data - Inicial" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="388,218" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Text="[StartDate]" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CvElementArea="68, 42, 86, 21" CvTextArea="71, 46, 80, 14" CvTextArgument="01/08/2023" CvType="InputBox" DesignTimeRectangle="68, 42, 87, 22" DesignTimeScaleFactor="1" FriendlyName="'01/08/2023'" FullSelectorArgument="&lt;wnd cls='TDateEdit' idx='4' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TDateEdit' check:text='01/08/2023' /&gt;" Guid="e70323b5-a572-4361-825c-ae75718ecfe5" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFsAAAAaCAYAAADYMiBQAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHZSURBVGhD7Zg7bgIxEIa3ywGi3CBFzsCBkPYGuUHabdNRcgJKToGUAolmRYMoVlR0jh/rfYzHD7y2oZiRPolde37bv8cmoeq6jhFlILMLMpi92WyIDIhAza7rmkhI27ZusynSRZDZ1fcfEQH7+Ro/8yCzM0JmF+R1zN7euPKNrbG2FOTWD2CB2We2k086kIXIBfI4nOfvDU6sucB+Pv2A8Qcw/f6dDmOOPv3H83/jzDYnvz7w58uVreSzbyIAuSl31jT6XaC+tR3g1VfGHPcnS7tvfJjf9wf51cf7MD8RD5k9FZcLQhYLBzUxF+bX95kxBdNX5uy2Y7/V/m7o28f35Zu8htlG1QlC9M1jil4jqD4Ebkj4+hQwXzOd48JrJIXZeLtff17JtsUGbLbOnc09fH14PkT1eW5lN1d25M3T46jw6Zvt6DG26mv6yovYbIUtH4HP5bN6G06YiERfkCMus205IfpQFxvHrt9vDg98I/zjO/PlJs+vLtE/srJFguvO7CcLY7rw0KobwvOnFzTVpS+qFIvZZjnGD8iXmzOL6Du7H3QBrqpLQW79GJ70H6SqGntVLyW3fhz020hByOyCRJlNkSacZotGIi2o2RT5wjCbyA+ZXYyO/QORKB8S6ddeCwAAAABJRU5ErkJggg==" InformativeScreenshot="66aece279307b5d546f92db687ff5eca.png" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfBpro1' title='Novo Lançamento de Produção' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Visible" WaitForReadyArgument="Complete" />
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="0.4" DelayBefore="0.4" DisplayName="Sublote" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="388,218" sap2010:WorkflowViewState.IdRef="NTypeInto_2" ScopeIdentifier="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Text="[Sublote]" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CvElementArea="273, 43, 21, 19" CvTextArea="282, 47, 8, 10" CvTextArgument="3" CvType="InputBox" DesignTimeRectangle="273, 42, 22, 21" DesignTimeScaleFactor="1" FriendlyName="'3'" FullSelectorArgument="&lt;wnd cls='TIntegerEdit' idx='17' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TIntegerEdit' check:text='3' /&gt;" Guid="71e5886c-52e9-4a66-b2fa-5021595272b8" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABoAAAAZCAYAAAAv3j5gAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACSSURBVEhL7ZLBDYAgDEU7VwciYZuOwBQuw5EF2KCmihEFPWAhmviSf6geXv4PEGPkERkvcs6pR6iKrLVqCSHci7T4Rc18T0QIDCAxPKVvOSoikSD59ZgMgylV+tP1FnnC/tMdkEZI6dh5LvLEmLc43wmdRtJimU2CvL2LHP3pLvhFzbxDJD81UxX1ohD1ziBR5BmLYFj9uDaVQQAAAABJRU5ErkJggg==" InformativeScreenshot="fa98027a58904607ab5dbc6099bda197.png" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfBpro1' title='Novo Lançamento de Produção' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Visible" WaitForReadyArgument="Complete" />
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="0.4" DelayBefore="0.4" DisplayName="EndDate" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="388,218" sap2010:WorkflowViewState.IdRef="NTypeInto_3" ScopeIdentifier="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Text="[StartDate]" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CvElementArea="395, 41, 89, 23" CvTextArea="397, 46, 82, 14" CvTextArgument="01/08/2023" CvType="InputBox" DesignTimeRectangle="396, 42, 87, 22" DesignTimeScaleFactor="1" FriendlyName="'01/08/2023'" FullSelectorArgument="&lt;wnd cls='TDateEdit' idx='2' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TDateEdit' check:text='01/08/2023' /&gt;" Guid="37d1fe66-ba27-452c-8073-830425e83cd0" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFsAAAAaCAYAAADYMiBQAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGgSURBVGhD7ZbRsYQgDEWti4KcsRtLsAqb8dMG7IAFVBZIIHEF3vvImcnHLuSGXKK7w3EcWqJPiNkdw5u9LItEg7CgZk/TJFEx9n0vmy3UQ8zuiJjdETG7I39n9jrqYRj1en2sTmv9H3hg9qrHYTAN3IE04ho0ayPV4qZnle6j9Bn1PZj+9d2dD85I6b/NZ5sND7+O5rOazYqFOkiCuxSl5zPZwNTPrieQ+qcxym94Wj/Nv/YT53tkdijuGkKaTYtCYGO0PmVGCKZ/mhN+tc0K6OfrU/mQ/2E2mDoLR59+TB2ofkp6Ifz+TtL8m/CML18jNczG12n9eFJyzdL1fW50dn5/eH4Kvqev2duslbl1uEzpw3X0Mc7q31yTBzZw+8vlI7izxE9YpR/ILyWzczkc/VQXq5PXt72by8leBF2/mI8Yiw0D02xL6Z15HTZaNxEW406dD+KvV2pqSd9OqdcNItpcqM/Id5cTrf/8zn5Paepq0Fq/Bp3MPqcmP9Vvaa1fh26TLYjZXRGzO1I02y5K1A3UbKEdwGyJ9iFmd4tDfwBFaNsNQE7SowAAAABJRU5ErkJggg==" InformativeScreenshot="855a1a0d86ba9d3e9fda6b6c61cba5fd.png" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfBpro1' title='Novo Lançamento de Produção' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Visible" WaitForReadyArgument="Complete" />
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="0.4" DelayBefore="0.4" DisplayName="Etapa" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="388,218" sap2010:WorkflowViewState.IdRef="NTypeInto_4" ScopeIdentifier="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Text="[Etapa]" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CvElementArea="67, 67, 50, 21" CvTextArea="106, 72, 7, 10" CvTextArgument="0" CvType="InputBox" DesignTimeRectangle="68, 67, 49, 21" DesignTimeScaleFactor="1" FriendlyName="'0'" FullSelectorArgument="&lt;wnd cls='TIntegerEdit' idx='15' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TIntegerEdit' check:text='0' /&gt;" Guid="97f21cfc-93b1-40b2-b6c5-67c964cca55e" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADUAAAAZCAYAAACRiGY9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACcSURBVFhH7dTRDYQgDMbxztWBmrBNR2AKluGRBdigJ4rxTo336tf0nzQRffoFkHrv5m18o3LO0DO6RaWUIKe19oxCLFAoBQolWJQyGdEYsTLf7UGiqrKx1m1RxEh+WZAo5e/dKSas83nLB+p0BGOn3lJVsf1KLQtjD3dqhax/vjF8AGeYqD8FCqVAofSIGh9R5xbloQvK0zhEdfsAgqp1Y4fONm8AAAAASUVORK5CYII=" InformativeScreenshot="0a0e09e2a33c9db6b8e58ed11662b97b.png" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfBpro1' title='Novo Lançamento de Produção' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Visible" WaitForReadyArgument="Complete">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CvTextArgument="Etapa :" CvType="Text" DesignTimeRectangle="9, 72, 34, 14" ElementType="Text" FriendlyName="'Etapa'" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="0.4" DelayBefore="0.4" DisplayName="Equipamento" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="388,254" sap2010:WorkflowViewState.IdRef="NTypeInto_5" ScopeIdentifier="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Text="[Equipamento]" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CvElementArea="67, 92, 50, 21" CvTextArea="106, 97, 7, 10" CvTextArgument="0" CvType="InputBox" DesignTimeRectangle="68, 92, 49, 21" DesignTimeScaleFactor="1" FriendlyName="'0'" FullSelectorArgument="&lt;wnd cls='TIntegerEdit' idx='14' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TIntegerEdit' check:text='0' /&gt;" Guid="e87d1245-28cd-4b75-af23-64d23f900525" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADUAAAAZCAYAAACRiGY9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACcSURBVFhH7dTRDYQgDMbxztWBmrBNR2AKluGRBdigJ4rxTo336tf0nzQRffoFkHrv5m18o3LO0DO6RaWUIKe19oxCLFAoBQolWJQyGdEYsTLf7UGiqrKx1m1RxEh+WZAo5e/dKSas83nLB+p0BGOn3lJVsf1KLQtjD3dqhax/vjF8AGeYqD8FCqVAofSIGh9R5xbloQvK0zhEdfsAgqp1Y4fONm8AAAAASUVORK5CYII=" InformativeScreenshot="8aaa9271818743b022e7677a16d399d5.png" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfBpro1' title='Novo Lançamento de Produção' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Visible" WaitForReadyArgument="Complete">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CvTextArgument="Equipam." CvType="Text" DesignTimeRectangle="9, 97, 44, 14" ElementType="Text" FriendlyName="'Equipam.'" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="0.4" DelayBefore="0.4" DisplayName="Ficha" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="388,254" sap2010:WorkflowViewState.IdRef="NTypeInto_6" ScopeIdentifier="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Text="[Ficha]" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CvElementArea="68, 116, 50, 22" CvTextArea="70, 121, 9, 12" CvTextArgument="0" CvType="InputBox" DesignTimeRectangle="68, 117, 49, 21" DesignTimeScaleFactor="1" FriendlyName="'0'" FullSelectorArgument="&lt;wnd cls='TIntegerEdit' idx='11' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TIntegerEdit' check:text='0' /&gt;" Guid="969e0d76-49b6-4cae-83c3-a0d4bbd32091" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADUAAAAZCAYAAACRiGY9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACkSURBVFhH7dPNDcMgDAXgN5cHssQ2jMAUWSZHFmADFwhtDqGVokqodv2kJ/Fz+gRGKUWs1TYqpaS6LVNUCEFlc86fURrzNQrAWP1OHDWLoxblFioSOgJg2caZatQeSSjux2ZjAR8s1ahI5+tUlTDFvrKFGl/QX2pRbswUy3Ok6kbIwkx1SAU0BEAvoG7UmzhqURylJf+HapdaO0VZyAVlqQZRRR6X1UuNWLX9TgAAAABJRU5ErkJggg==" InformativeScreenshot="0da33f6257d9fe4571abcdd9327aa8f4.png" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfBpro1' title='Novo Lançamento de Produção' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Visible" WaitForReadyArgument="Complete">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CvTextArgument="Ficha :" CvType="Text" DesignTimeRectangle="9, 122, 33, 12" ElementType="Text" FriendlyName="'Ficha'" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <Delay Duration="00:00:01" sap:VirtualizedContainerService.HintSize="388,90" sap2010:WorkflowViewState.IdRef="Delay_5" />
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="0.4" DelayBefore="0.4" DisplayName="Informações" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="388,254" sap2010:WorkflowViewState.IdRef="NTypeInto_7" ScopeIdentifier="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Text="[&quot;By Robots - ID: &quot; + in_transactionitem.iTEM(&quot;Id&quot;).ToString]" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CvType="InputBox" DesignTimeRectangle="68, 142, 259, 21" DesignTimeScaleFactor="1" FriendlyName="'TEdit'" FullSelectorArgument="&lt;wnd cls='TEdit' idx='9' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TEdit' /&gt;" Guid="344946cf-d99d-4603-a08e-e7373890b099" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAQcAAAAZCAYAAAA8AOv4AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACHSURBVHhe7dSxCQMxAARBt/tdqTc1oA7eKDHGXr4BzcBGl99rrXVL0m/OQVL2OYcxhqTD2/IcruuSdGhzzudzAM7kHIDkHIDkHIDkHIDkHIDkHIDkHIDkHIDkHIDkHIDkHIDkHIDkHIDkHIDkHIDkHID0eA57lHRueQ4A2985SNJ3zkFStO43Unck1LTSyG8AAAAASUVORK5CYII=" InformativeScreenshot="995a65365cd912517fb2d1c2b908b521.png" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfBpro1' title='Novo Lançamento de Produção' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CvTextArgument="Inform." CvType="Text" DesignTimeRectangle="9, 147, 32, 12" ElementType="Text" FriendlyName="'Inform.'" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="0.4" DelayBefore="0.4" DisplayName="Encarregado" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="388,254" sap2010:WorkflowViewState.IdRef="NTypeInto_8" ScopeIdentifier="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Text="[Encarregado]" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CvElementArea="67, 166, 50, 21" CvTextArea="105, 171, 8, 10" CvTextArgument="0" CvType="InputBox" DesignTimeRectangle="68, 166, 49, 21" DesignTimeScaleFactor="1" FriendlyName="'0'" FullSelectorArgument="&lt;wnd cls='TIntegerEdit' idx='18' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TIntegerEdit' check:text='0' /&gt;" Guid="be97b218-0470-4f2f-a4de-b158d9be24cc" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADUAAAAZCAYAAACRiGY9AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACcSURBVFhH7dTRDYQgDMbxztWBmrBNR2AKluGRBdigJ4rxTo336tf0nzQRffoFkHrv5m18o3LO0DO6RaWUIKe19oxCLFAoBQolWJQyGdEYsTLf7UGiqrKx1m1RxEh+WZAo5e/dKSas83nLB+p0BGOn3lJVsf1KLQtjD3dqhax/vjF8AGeYqD8FCqVAofSIGh9R5xbloQvK0zhEdfsAgqp1Y4fONm8AAAAASUVORK5CYII=" InformativeScreenshot="3a10c0dc4abc6b35ca453496e57fe54c.png" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfBpro1' title='Novo Lançamento de Produção' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Visible" WaitForReadyArgument="Complete">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CvTextArgument="Encar." CvType="Text" DesignTimeRectangle="9, 171, 31, 12" ElementType="Text" FriendlyName="'Encar.'" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DelayAfter="0.4" DelayBefore="0.4" DisplayName="Quantidade" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="388,218" sap2010:WorkflowViewState.IdRef="NTypeInto_9" ScopeIdentifier="eedab4f0-2d5b-42d5-93d8-cf637d6b6aa1" Text="[Quantidade]" Version="V3">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable CvElementArea="550, 42, 105, 23" CvTextArea="553, 46, 49, 12" CvTextArgument="0.00000" CvType="InputBox" DesignTimeRectangle="550, 42, 105, 22" DesignTimeScaleFactor="1" FriendlyName="'0.00000'" FullSelectorArgument="&lt;wnd cls='TDoubleEdit' idx='5' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TDoubleEdit' check:text='0.00000' /&gt;" Guid="44529f0d-68a0-456a-9dfb-804a054aba89" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAG0AAAAaCAYAAAC939IvAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD4SURBVGhD7ZbBDYMwDEU9lweKxDYZgSlYhiMLZAMXQ6CojSx6SWPyn/QlguVD/CICpZQE8RVIc5hT2jiOSMNRitKGYUAazLIstjTQHt1II6L85B9IcwikOQTSHPKTtMi0bZ4oyJTf3cHqq1XT9VO4LW2OLBznfTEFofA5qjJWX81al9IiX0/0JIFjfrax+mrWIE2HUfgslbD6atYgTYdxOd0WVl/NWqd3WpDjqlgXwpd7xMLqq1nrUto2gHXjunkifg8moz8AWjt/Ag6svoo1XT+F+9KcA2kOgTSHQBr4K5DmEEhziClNi0ibKUoD7fMlDfETSHOXJC/Svxt57COfpAAAAABJRU5ErkJggg==" InformativeScreenshot="82cc7c4339e28d25a59c621ccca299a8.png" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfBpro1' title='Novo Lançamento de Produção' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Visible" WaitForReadyArgument="Complete">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CvTextArgument="Quant.[TN]:" CvType="Text" DesignTimeRectangle="489, 47, 57, 14" ElementType="Text" FriendlyName="'01/08/2023 Quant.[TN]'" ImageBase64="" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NTypeInto.Target>
+            </uix:NTypeInto>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="0, 0, 1023, 690" FilePath="[in_PC]" IconBase64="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" InformativeScreenshot="4b237c49f309ee30570efb39cca26529.png" Selector="&lt;wnd app='sga.exe' cls='TfBpro1' title='*' /&gt;" Title="Novo Lançamento de Produção" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

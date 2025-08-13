@@ -1,0 +1,15 @@
+﻿{
+  "Id": "Zh0NdZNpT06Q1giwoGvFWQ",
+  "Reference": "_rg2LhDN2kaxZz0ryAvJuA/Zh0NdZNpT06Q1giwoGvFWQ",
+  "ParentRef": "_rg2LhDN2kaxZz0ryAvJuA/HEWquVzxRkaS5mLmtuWSdw",
+  "Name": "Diferença de horimetro",
+  "Type": "Screen",
+  "Created": "2023-08-26T21:41:32.673507Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=23.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "Updated": "2023-08-26T21:41:46.8920743Z",
+  "UpdatedBy": [
+    "UiPath.Platform, Version=23.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

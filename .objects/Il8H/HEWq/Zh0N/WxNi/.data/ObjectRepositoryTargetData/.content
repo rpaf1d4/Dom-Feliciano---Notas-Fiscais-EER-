@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="KTDNQ2fLNUmht8ZLUgpt4Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CvTextArgument="X Continuar [F7]" CvType="Text" DesignTimeRectangle="499, 105, 110, 25" DesignTimeScaleFactor="1" ElementType="Button" FriendlyName="'Continuar [F7]'" FullSelectorArgument="&lt;wnd cls='TBitBtn' title='Continuar [F7]' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TBitBtn' title='Continuar [F7]' check:text='Continuar [F7]' /&gt;" Guid="b022b641-ef05-4eda-9db1-36a029224639" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAHIAAAAdCAYAAAB2fzjyAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAGxSURBVGhD7ZaBjYMwDEVZly0Yhd1YgA24+FSfjLETh4tpk7rSE8m3A6RPAqZ934+gf0LkIPyJjF9/v3meZZHbtgWdsK5rXiTOg88mRA5CiByEEDkIbxN5TNOxJOAo1YM63ESiqFwNkXqCOlxEnkQti14T6hJT6qNIPbW0Ok8Jes84plhyPFcOf5HAS5aW55A2Yt0c5+66/0Cvab3+nTXuj1Yqjc+ldZyWf37Lc1mplcJ7rPfs+rGT7uIsDzFKBEobgTpCM1rjvbxH68Uxn2OvlOGc5tJYg/dY1gCuIoF0J24itU3DkdZoLmWlXmnO81IdxxTah3VLJuEu8iIReEBkKa/p5XMYU3idQnOtB5HqpTXIex6tQIN3JK/h3JLX9N7JEZprPYBlfY7nPnYkDDKljWDGazV5bW9NP4XmWg9gWZ/DRWS6uijtkr1y6RwU2AxFq9GM9/AxP/I6jqU+zLU6heZaD2BZn6O5yHRlVVauNipWERqfI5KJOtUHlwiAiLsya9b6ilRE/fZ8gcQncXlHgqQQ9SwuIoPnCZGDkBUJxaAfRJEQBv1xERn0TYgcgv34ASyEJvwQRpo8AAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfMensat' title='Lançamento de Produção' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Visible">
+      <imageRef attrName="InformativeScreenshot" originalValue="1bd9be9db4ad6e5e2ac17effad88b81f.png" xmlns="">001fbCh5-oE6kHZcRpvzz_A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetAttributeGeneric</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

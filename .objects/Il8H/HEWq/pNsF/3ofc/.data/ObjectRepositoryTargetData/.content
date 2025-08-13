@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jzdOjGVLUUWRsBGAmMoOrQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CvElementArea="197, 137, 86, 22" CvTextArea="200, 142, 10, 13" CvTextArgument="0" CvType="InputBox" DesignTimeRectangle="197, 138, 87, 22" DesignTimeScaleFactor="1" FriendlyName="'0'" FullSelectorArgument="&lt;wnd cls='TGroupBox' title='Novo Registro' /&gt;&lt;wnd cls='TIntegerEdit' idx='3' /&gt;" FuzzySelectorArgument="&lt;wnd cls='TGroupBox' title='Novo Registro' /&gt;&lt;wnd cls='TIntegerEdit' check:text='0' /&gt;" Guid="a4a18b2a-0370-4ec6-823a-e919f5956606" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFsAAAAaCAYAAADYMiBQAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAD+SURBVGhD7ZYxCoNAEEU9Ts6QAwneIDdIu0ew9ASWnkJIEUgjNmKxWNlNmEkUjWbZAZ3qP3jgrlaPZdbEe0/QRsQ2dI6d5zk8QWY3dpZl8ECbpgnHZpLbI0q6X+R7sA9iG4LYhiC2IerY12qUPaHrV+8QO4wqtoReBJZ13c5rxA6jiN1S+XOSWdeN5BxixxAf2/X0XJziybQmKgvEjiE+djFsZjTLsZ/VS54ROwxiG6IbI39iY4zEobsgaaB0EZrFBRmPIvbnV28aGSKPFvz6RaOKzbpOtr6sTzpih1HHDonYYRDbEMQ2BLENCcbml/BYd2OD89jEhueL2GZ6egNcTB0R33yqPQAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;wnd app='sga.exe' cls='TfChv1' title='Registro de Horímetro e Velocímetro' /&gt;" SearchSteps="Selector" Version="V2" Visibility="Visible">
+      <imageRef attrName="InformativeScreenshot" originalValue="8ca88148ce4ab9243dd0b2bf50343d7f.png" xmlns="">05vxIIANnVE66GNIk_IDMCA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
